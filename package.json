@@ -4,14 +4,21 @@
   "description": "your year in opencode - spotify wrapped style",
   "type": "module",
   "bin": {
-    "opencode-wrapped": "./bin/cli.js"
+    "opencode-wrapped": "bin/cli.js"
   },
   "main": "src/index.ts",
   "scripts": {
     "start": "bun run src/index.ts",
     "build": "bun build src/index.ts --outdir bin --target node --format esm && mv bin/index.js bin/cli.js && echo '#!/usr/bin/env node' | cat - bin/cli.js > temp && mv temp bin/cli.js && chmod +x bin/cli.js"
   },
-  "keywords": ["claude", "ai", "wrapped", "analytics", "cli", "year-in-review"],
+  "keywords": [
+    "claude",
+    "ai",
+    "wrapped",
+    "analytics",
+    "cli",
+    "year-in-review"
+  ],
   "author": "",
   "license": "MIT",
   "devDependencies": {
