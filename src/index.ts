@@ -214,6 +214,6 @@ async function runWrapped(source: "claude" | "opencode"): Promise<void> {
 
 // parse args
 const args = process.argv.slice(2);
-const isOpenCode = args.includes("--opencode") || args.includes("-o");
+const isClaude = args.includes("--claude") || args.includes("-c");
 
-runWrapped(isOpenCode ? "opencode" : "claude").catch(console.error);
+runWrapped(isClaude ? "claude" : "opencode").catch(console.error);

@@ -1,15 +1,23 @@
-# claude-code-wrapped
+# opencode-wrapped
 
-To install dependencies:
+your year in opencode - spotify wrapped style
+
+## usage
+
+```bash
+bunx opencode-wrapped
+```
+
+or install globally:
+
+```bash
+bun install -g opencode-wrapped
+opencode-wrapped
+```
+
+## development
 
 ```bash
 bun install
+bun run start
 ```
-
-To run:
-
-```bash
-bun run index.ts
-```
-
-This project was created using `bun init` in bun v1.3.3. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
